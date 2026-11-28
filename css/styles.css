@@ -181,7 +181,7 @@ footer {
 .project-controls {
     display: flex;
     gap: 12px;
-    margin-bottom: 20px;
+    margin: 0 0 20px;
 }
 
 .project-controls select {
@@ -202,4 +202,91 @@ footer {
 }
 .dark-mode #repo-container div {
     background: #2a2a2a;
+}
+.skill-card {
+    position: relative;
+    display: inline-block;
+    padding: 15px;
+    margin: 10px;
+    background: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.skill-image {
+    position: absolute;
+    top: 50px;
+    left: 0;
+    width: 200px;
+    display: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.skill-card:hover .skill-image {
+    display: block;
+}
+.profile-img{
+    width:200px;
+    border-radius:50%;
+}
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-image {
+    width: 150px;
+    border-radius: 15px;
+}
+
+.skills-container {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.skill-card {
+    position: relative;
+    padding: 12px 20px;
+    background: white;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.skill-image {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 250px;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+    border-radius: 10px;
+    z-index: 100;
+}
+
+.skill-card:hover .skill-image {
+    opacity: 1;
+    visibility: visible;
+}
+
+@media (max-width: 768px) {
+    .about-container {
+        gap: 20px;
+    }
+
+    .about-image {
+        width: 120px;
+    }
+}
+nav a:hover{
+    color:#9e69de;
 }
