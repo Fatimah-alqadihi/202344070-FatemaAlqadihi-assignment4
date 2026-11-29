@@ -1,0 +1,181 @@
+<h1>AI Usage Report</h1>
+
+<h2>Student Information</h2>
+
+<p><strong>Name:</strong> Fatimah Alqadihi</p>
+<p><strong>Student ID:</strong> [202344070]</p>
+<p><strong>Date:</strong> 28 November 2026</p>
+
+<hr>
+
+<h2>Tools Used &amp; Use Cases</h2>
+
+<h3> Microsoft Copilot</h3>
+
+<p>
+The AI tool was used throughout the development and refinement of the personal
+portfolio website. It provided support in the following areas:
+</p>
+
+<ul>
+    <li>Reviewing the project requirements and grading rubric.</li>
+    <li>Creating a project completion plan.</li>
+    <li>Reviewing existing HTML, CSS, and JavaScript files.</li>
+    <li>Suggesting improvements for website layout and responsiveness.</li>
+    <li>Providing UI/UX recommendations for the About Me section.</li>
+    <li>Proposing innovative features to enhance the portfolio.</li>
+    <li>Assisting with CSS styling and image positioning.</li>
+    <li>Providing guidance for GitHub Pages deployment.</li>
+    <li>Supporting documentation preparation.</li>
+</ul>
+
+<hr>
+
+<h2>Benefits &amp; Challenges</h2>
+
+<h3>Benefits</h3>
+
+<ul>
+    <li>Helped identify missing assignment requirements.</li>
+    <li>Improved website organisation and visual design.</li>
+    <li>Assisted in debugging layout and styling issues.</li>
+    <li>Reduced development time by providing example code and explanations.</li>
+    <li>Helped understand the GitHub Pages deployment process.</li>
+</ul>
+
+<h3>Challenges</h3>
+
+<ul>
+    <li>Some AI-generated code required modification to fit the website structure.</li>
+    <li>CSS styling suggestions occasionally conflicted with existing styles.</li>
+    <li>Additional testing was required to ensure compatibility with the project.</li>
+</ul>
+
+<hr>
+
+<h2>Learning Outcomes</h2>
+
+<p>
+Through the use of AI tools, I learned and strengthened my understanding of:
+</p>
+
+<ul>
+    <li>HTML page structure and organisation.</li>
+    <li>Responsive web design using Flexbox.</li>
+    <li>CSS image positioning and layout techniques.</li>
+    <li>GitHub Pages deployment and hosting.</li>
+    <li>Debugging and testing web applications.</li>
+    <li>Documentation and project organisation practices.</li>
+</ul>
+
+<hr>
+
+<h2>Responsible Use &amp; Modifications</h2>
+
+<p>
+All AI-generated suggestions were reviewed, modified, and tested before being
+incorporated into the project.
+</p>
+
+<ul>
+    <li>All code suggestions were studied and understood before implementation.</li>
+    <li>Generated code was modified to match the project requirements.</li>
+    <li>Layout and styling suggestions were adjusted to fit the website design.</li>
+    <li>Testing was performed after every major change.</li>
+    <li>Final work reflects my own understanding and implementation.</li>
+    <li>Academic integrity guidelines were followed throughout the assignment.</li>
+</ul>
+
+<hr>
+
+<h2>Usage Log</h2>
+
+<table border="1" cellpadding="8" cellspacing="0">
+    <tr>
+        <th>ID</th>
+        <th>Tool (Model)</th>
+        <th>Date</th>
+        <th>Purpose</th>
+        <th>Files Affected</th>
+        <th>Changes &amp; Verification</th>
+    </tr>
+
+    <tr>
+        <td>C01</td>
+        <td>Copilot</td>
+        <td>28-Nov-2026</td>
+        <td>Reviewed assignment requirements and created project plan.</td>
+        <td>README.md, Project Structure</td>
+        <td>Compared assignment requirements with website features and created a development plan.</td>
+    </tr>
+
+    <tr>
+        <td>C02</td>
+        <td>Copilot</td>
+        <td>28-Nov-2026</td>
+        <td>Reviewed HTML, CSS, and JavaScript files.</td>
+        <td>index.html, styles.css, script.js</td>
+        <td>Verified existing functionality against assignment requirements.</td>
+    </tr>
+
+    <tr>
+        <td>C03</td>
+        <td>Copilot</td>
+        <td>28-Nov-2026</td>
+        <td>Generated innovation feature ideas.</td>
+        <td>index.html, styles.css</td>
+        <td>Evaluated suggestions and selected a hover-based skills feature.</td>
+    </tr>
+
+    <tr>
+        <td>C04</td>
+        <td>Copilot</td>
+        <td>28-Nov-2026</td>
+        <td>Improved the About Me section layout.</td>
+        <td>index.html, styles.css</td>
+        <td>Implemented Flexbox layout and verified appearance in browser.</td>
+    </tr>
+
+    <tr>
+        <td>C05</td>
+        <td>Copilot</td>
+        <td>28-Nov-2026</td>
+        <td>Debugged image sizing issues.</td>
+        <td>styles.css</td>
+        <td>Adjusted image dimensions and visually tested results.</td>
+    </tr>
+
+    <tr>
+        <td>C06</td>
+        <td>Copilot</td>
+        <td>28-Nov-2026</td>
+        <td>Assisted with GitHub Pages deployment.</td>
+        <td>Repository Settings</td>
+        <td>Followed deployment instructions and checked hosting configuration.</td>
+    </tr>
+
+    <tr>
+        <td>C07</td>
+        <td>Copilot</td>
+        <td>28-Nov-2026</td>
+        <td>Generated assignment documentation.</td>
+        <td>docs/ai-usage-report.md</td>
+        <td>Reviewed and customised generated content before inclusion.</td>
+    </tr>
+</table>
+
+<hr>
+
+<h2>AI Usage Declaration</h2>
+
+<p>
+I declare that this report and the attached evidence document all of my AI use
+in this assignment, with complete and unedited conversations, and that I
+understand and can explain all the code I submitted. I understand that
+undeclared AI use or a false declaration will be treated as plagiarism
+according to KFUPM regulations.
+</p>
+
+<p><strong>Name:</strong> Fatimah Alqadihi</p>
+<p><strong>Student ID:</strong> 202344070</p>
+<p><strong>Date:</strong> 28 November 2026</p>

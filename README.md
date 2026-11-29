@@ -1,8 +1,8 @@
 
-# 202344070-FatimahAlqadihi-assignment3
+# 202344070-FatimahAlqadihi-assignment4
 
 
-# Personal Portfolio Website - Assignment 3
+# Personal Portfolio Website - Assignment 4
 
 ## Project Description
 
@@ -22,7 +22,7 @@ This project is a personal portfolio website developed for SWE Assignment 4. It 
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/USERNAME/REPOSITORY_NAME.git
+git clone https://github.com/Fatimah-alqadihi/202344070-FatemaAlqadihi-assignment4.git
 ```
 
 2. Open the project folder.
@@ -47,8 +47,11 @@ docs/ai-usage-report.md
 
 ## Live Website
 
-GitHub Pages: (https://github.com/Fatimah-alqadihi/202344070-FatimahAlqadihi-assignment3)
+GitHub Pages: (https://github.com/Fatimah-alqadihi/202344070-FatemaAlqadihi-assignment4)
 
 ## Author
 
 Fatimah Alqadihi
+
+## Presentation link 
+https://drive.google.com/file/d/1pd-k4gvWM1fOSMlt4H6WmmO4xhqwedu3/view?usp=sharing

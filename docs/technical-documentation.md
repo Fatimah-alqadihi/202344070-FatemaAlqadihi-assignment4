@@ -11,8 +11,8 @@ This portfolio website was developed as part of SWE Assignment 3. The applicatio
 ## Technologies Used
 
 - **HTML5** for website structure
-- **CSS3** for styling and responsive layout
-- **JavaScript (ES6)** for interactivity and application logic
+- **CSS** for styling and responsive layout
+- **JavaScript** for interactivity and application logic
 - **GitHub API** for dynamically displaying repository information
 - **Local Storage** for saving user preferences
 - **GitHub Pages** for deployment
